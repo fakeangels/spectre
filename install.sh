@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
-# Required Notice: Copyright 2026 STACK (https://github.com/333stack/spectre). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
+# Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/spectre). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
 # spectre installer for Linux (x86_64). Installs for the current user only, no root needed for spectre itself.
-#   curl -fsSL https://raw.githubusercontent.com/333stack/spectre/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/fakeangels/spectre/main/install.sh | bash
 #   ./install.sh --uninstall
 #   ./install.sh --from dist/spectre-linux-x86_64.tar.gz   (install a local build)
 set -euo pipefail
 
-REPO=${SPECTRE_REPO:-333stack/spectre}
+REPO=${SPECTRE_REPO:-fakeangels/spectre}
 BIN=${XDG_BIN_HOME:-$HOME/.local/bin}
 DATA=${XDG_DATA_HOME:-$HOME/.local/share}
 ASSET=spectre-linux-x86_64.tar.gz

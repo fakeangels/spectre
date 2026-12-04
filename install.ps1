@@ -1,6 +1,6 @@
-# Required Notice: Copyright 2026 STACK (https://github.com/333stack/spectre). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
+# Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/spectre). Licensed under PolyForm Noncommercial 1.0.0, see LICENSE.md.
 # spectre installer for Windows (x64). Per-user, no admin.
-#   irm https://raw.githubusercontent.com/333stack/spectre/main/install.ps1 | iex
+#   irm https://raw.githubusercontent.com/fakeangels/spectre/main/install.ps1 | iex
 #   .\install.ps1 -Uninstall
 #   .\install.ps1 -From .\spectre-windows-x64.zip   (install a local build)
 param([switch]$Uninstall, [string]$From)
@@ -8,7 +8,7 @@ $ErrorActionPreference = 'Stop'
 $ProgressPreference = 'SilentlyContinue'  # Windows PowerShell 5.1 downloads crawl with the progress bar on
 [Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072  # TLS 1.2 on 5.1
 
-$Repo = if ($env:SPECTRE_REPO) { $env:SPECTRE_REPO } else { '333stack/spectre' }
+$Repo = if ($env:SPECTRE_REPO) { $env:SPECTRE_REPO } else { 'fakeangels/spectre' }
 $Dir = Join-Path $env:LOCALAPPDATA 'Programs\spectre'
 $Lnk = Join-Path ([Environment]::GetFolderPath('Programs')) 'spectre.lnk'
 
