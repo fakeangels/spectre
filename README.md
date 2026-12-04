@@ -48,12 +48,12 @@ kitui also runs as an injectable in-game overlay on Windows. spectre is just one
 
 **Linux (x86_64)**, needs glibc 2.38+ and SDL3 (Arch, Fedora 42+, Ubuntu 25.04+, Debian 13); the installer offers to install yt-dlp, ffmpeg and SDL3 if missing:
 ```sh
-curl -fsSL https://raw.githubusercontent.com/333stack/spectre/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/fakeangels/spectre/main/install.sh | bash
 ```
 
 **Windows 10/11 (x64)**, in PowerShell; downloads yt-dlp and ffmpeg if you don't have them:
 ```powershell
-irm https://raw.githubusercontent.com/333stack/spectre/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/fakeangels/spectre/main/install.ps1 | iex
 ```
 
 Uninstall: `./install.sh --uninstall` or `.\install.ps1 -Uninstall`.
@@ -74,6 +74,6 @@ Copyright 2026 STACK. spectre and kitui are both my work. [PolyForm Noncommercia
 
 - You may use, modify and share spectre for any noncommercial purpose.
 - You must always credit the author: keep the `Required Notice` line and the license with every copy, modified or not.
-- Commercial use requires prior written permission. Contact [@333stack](https://github.com/333stack).
+- Commercial use requires prior written permission. Contact [@fakeangels](https://github.com/fakeangels).
 
 The bundled UI font is LGPL; see `NOTICE.txt` in each release. yt-dlp and ffmpeg are separate programs under their own licenses.

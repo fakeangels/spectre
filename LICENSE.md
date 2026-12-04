@@ -1,6 +1,6 @@
-Required Notice: Copyright 2026 STACK (https://github.com/333stack/spectre)
+Required Notice: Copyright 2026 STACK (https://github.com/fakeangels/spectre)
 
-Commercial use of any kind requires prior written permission from the licensor (contact: https://github.com/333stack).
+Commercial use of any kind requires prior written permission from the licensor (contact: https://github.com/fakeangels).
 
 # PolyForm Noncommercial License 1.0.0
 
